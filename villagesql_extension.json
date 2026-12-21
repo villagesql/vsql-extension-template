@@ -1,0 +1,11 @@
+{
+  "name": "vsql_extension_template",
+  "label": "vsql_extension_template",
+  "version": "1.0.0",
+  "description": "Template project for creating VillageSQL extensions",
+  "maturity": "dev",
+  "license": "GPL-2.0",
+  "author": "Your Name",
+  "build_model": "cmake",
+  "abi_status": "stable"
+}
